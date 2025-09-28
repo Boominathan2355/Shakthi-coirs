@@ -1,0 +1,32 @@
+User-agent: *
+Allow: /
+
+# Important pages for SEO
+Allow: /#about
+Allow: /#products
+Allow: /#why-choose-us
+Allow: /#blog
+Allow: /#contact
+
+# Sitemap location
+Sitemap: https://srisakhticoirs.com/sitemap.xml
+
+# Block access to admin areas (if any in future)
+Disallow: /admin/
+Disallow: /private/
+Disallow: /.env
+
+# Allow all images and assets
+Allow: /images/
+Allow: /assets/
+Allow: *.css
+Allow: *.js
+Allow: *.png
+Allow: *.jpg
+Allow: *.jpeg
+Allow: *.gif
+Allow: *.svg
+Allow: *.webp
+
+# Crawl delay (optional)
+Crawl-delay: 1
